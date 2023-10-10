@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+/* font-family: 'Space Mono', monospace;
+font-family: 'Work Sans', sans-serif; */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Work Sans", sans-serif;
+}
+
+#root {
+  --Background: #2b2b2b;
+  --BackgroundSecondary: #3b3b3b;
+  --Caption-label-text: #858584;
+  --Text: #fff;
+  --Call-to-action: #a259ff;
+  --gradient-2: linear-gradient(128deg, #a259ff 49.75%, #377df7 136.56%);
+  --gradient-1: linear-gradient(101deg, #a259ff 13.57%, #ff6250 97.65%);
+}
+
+body {
+  background-color: #2b2b2b;
+  color: #fff;
+}
+
+.navContainer {
+  width: 1400px;
+  margin: 0 auto;
+}
+.container {
+  width: 1250px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+li {
+  list-style: none;
+}

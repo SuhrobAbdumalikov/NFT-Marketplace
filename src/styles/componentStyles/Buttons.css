@@ -1,0 +1,42 @@
+.primaryBtn,
+.secondaryBtn {
+  padding: 0 50px;
+  background-color: var(--Call-to-action);
+  color: var(--Text);
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.outlinePrimaryBtn,
+.outlineSecondaryBtn {
+  padding: 0 50px;
+  background-color: var(--Background);
+  border: 2px solid var(--Call-to-action);
+  color: var(--Text);
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.primaryBtn,
+.outlinePrimaryBtn p {
+  font-family: "Work Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 140%;
+  text-transform: capitalize;
+}
+
+.secondaryBtn,
+.outlineSecondaryBtn p {
+  font-size: 16px;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 600;
+  line-height: 140%;
+  text-transform: capitalize;
+}
