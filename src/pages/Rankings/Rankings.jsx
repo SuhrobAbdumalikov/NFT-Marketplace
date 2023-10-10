@@ -1,5 +1,9 @@
 const Rankings = () => {
-  return <div>Rankings</div>;
+  return (
+    <div>
+      <h1>Rankings</h1>
+    </div>
+  );
 };
 
 export default Rankings;

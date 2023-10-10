@@ -1,5 +1,9 @@
 const Artist = () => {
-  return <div>Artist</div>;
+  return (
+    <div>
+      <h1>Artist</h1>
+    </div>
+  );
 };
 
 export default Artist;

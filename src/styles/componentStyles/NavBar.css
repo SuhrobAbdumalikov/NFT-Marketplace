@@ -1,0 +1,31 @@
+.navBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+.logo {
+  cursor: pointer;
+}
+.navMenu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.navMenu li {
+  padding: 0 20px;
+}
+.navMenu li a {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 140%;
+  color: var(--Text);
+  transition: 0.2s ease-in-out;
+}
+.navMenu li a.active {
+  color: var(--Call-to-action);
+}
+.navMenu li a:hover {
+  color: var(--Call-to-action);
+}

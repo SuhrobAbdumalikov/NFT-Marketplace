@@ -1,0 +1,23 @@
+.mainInputDiv {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.mainInputDiv img {
+  position: absolute;
+  left: 20px;
+}
+.mainInputDiv input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--Caption-label-text);
+  outline: none;
+  background-color: var(--Text);
+  color: var(--Background);
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 140%;
+}

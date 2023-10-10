@@ -1,6 +1,9 @@
-
 const MarketPlace = () => {
-  return <div>MarketPlace</div>;
+  return (
+    <div>
+      <h1>Market Place</h1>
+    </div>
+  );
 };
 
 export default MarketPlace;

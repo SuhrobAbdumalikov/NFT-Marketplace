@@ -1,13 +1,17 @@
 import PropTypes from "prop-types";
 import "../../../styles/componentStyles/Buttons.css";
 
-const TertiaryBtn = ({ type, title, image, height }) => {
+const TertiaryBtn = ({ type, title, image, height, padding }) => {
   return (
     <div
       className={`${
         !type && type !== "outline" ? "secondaryBtn" : "outlineSecondaryBtn"
       }`}
-      style={height ? { height: height } : { height: 46 }}
+      style={
+        height && padding
+          ? { height: height, padding: padding }
+          : { height: 46, padding: "0 50px" }
+      }
     >
       <img src={image} alt="btnImg" />
       <p>{title}</p>
@@ -20,6 +24,7 @@ TertiaryBtn.propTypes = {
   title: PropTypes.string,
   image: PropTypes.any,
   height: PropTypes.any,
+  padding: PropTypes.any,
 };
 
 export default TertiaryBtn;
