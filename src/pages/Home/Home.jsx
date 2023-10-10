@@ -17,7 +17,9 @@ const Home = () => {
   return (
     <>
       <main>
-        <div className="container">main</div>
+        <div className="container">
+          <h1 style={{ height: "240px" }}>Home Page</h1>
+        </div>
       </main>
     </>
   );

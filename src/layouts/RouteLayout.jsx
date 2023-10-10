@@ -1,18 +1,19 @@
 import NavBar from "../components/NavBar/NavBar";
+import Footer from "../components/Footer/Footer";
 import { Outlet } from "react-router-dom";
 
 const RouteLayout = () => {
   return (
     <>
-      <header>
-        <div className="navContainer">
-          <NavBar />
-        </div>
-      </header>
+      <div className="navContainer">
+        <NavBar />
+      </div>
       <main>
         <Outlet />
       </main>
-      <footer></footer>
+      <div className="navContainer">
+        <Footer />
+      </div>
     </>
   );
 };

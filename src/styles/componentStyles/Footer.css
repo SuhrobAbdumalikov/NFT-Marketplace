@@ -1,0 +1,90 @@
+footer {
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 49px;
+}
+
+h3 {
+  font-family: "Space Mono", monospace;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 160%;
+  text-transform: capitalize;
+  margin-bottom: 30px;
+}
+.logoContent p,
+span,
+.exploreContent a,
+.bottomFooter a {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ccc;
+  line-height: 140%;
+  transition: 0.2s ease-in-out;
+}
+
+a:hover {
+  color: white;
+}
+
+.topFooter {
+  width: 100%;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.topFooter .logoContent p {
+  margin: 30px 0 20px 0;
+  width: 238px;
+}
+
+.socialMedia {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.socialMedia .socialIcon {
+  width: 32px;
+  height: 32px;
+  color: var(--Caption-label-text);
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.socialMedia .socialIcon:hover {
+  color: white;
+}
+
+.exploreContent {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.exploreContent .link {
+  margin-bottom: 20px;
+}
+
+.getEmailContent h3 + p {
+  margin-bottom: 20px;
+  width: 330px;
+  color: #ccc;
+}
+.getEmailContent .getEmail {
+  display: flex;
+  align-items: center;
+}
+.getEmailContent .getEmail .btnEmail {
+  margin-left: -70px;
+  z-index: 10;
+}
+
+footer .bottomFooter {
+  width: 100%;
+  border-top: 1px solid var(--Caption-label-text);
+  padding-top: 20px;
+}
