@@ -1,11 +1,12 @@
 import PropTypes from "prop-types";
 import "../../../styles/componentStyles/Titles.css";
 
-const SectionTitle = ({ sectionTitle }) => {
-  return <h3>{sectionTitle}</h3>;
+const SectionTitle = ({ sectionTitle,fontSize }) => {
+  return <h3 style={fontSize ? {fontSize:fontSize} : null}>{sectionTitle}</h3>;
 };
 SectionTitle.propTypes = {
   sectionTitle: PropTypes.string,
+  fontSize: PropTypes.any,
 };
 
 export default SectionTitle;

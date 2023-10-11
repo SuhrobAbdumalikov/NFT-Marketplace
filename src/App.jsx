@@ -14,6 +14,7 @@ import CreateWallet from "./pages/CreateWallet/CreateWallet";
 import CreateAccount from "./pages/CreateAccount/CreateAccount";
 import Artist from "./pages/Artist/Artist";
 import NFTPages from "./pages/NFT/NFTPages";
+import NotFound from "./pages/404NotFound/NotFound";
 
 function App() {
   const routes = createBrowserRouter(
@@ -26,6 +27,7 @@ function App() {
         <Route path="CreateAccount" element={<CreateAccount />} />
         <Route path="Artist" element={<Artist />} />
         <Route path="NFTPages" element={<NFTPages />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
     )
   );

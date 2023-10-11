@@ -11,7 +11,7 @@ const RouteLayout = () => {
       <main>
         <Outlet />
       </main>
-      <div className="navContainer">
+      <div className="container">
         <Footer />
       </div>
     </>

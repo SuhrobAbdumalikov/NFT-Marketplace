@@ -1,1 +1,73 @@
-@import "../main.css";
+.heroSection {
+  padding: 80px 0;
+}
+.heroSection .container {
+  display: flex;
+  align-items: start;
+  gap: 100px;
+}
+.heroSection .leftTexts {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 30px;
+}
+.leftTexts h1 {
+  font-size: 67px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 110%;
+  width: 510px;
+  text-transform: capitalize;
+}
+.sales {
+  display: flex;
+  align-items: start;
+  gap: 50px;
+}
+.sales h4 {
+  font-family: "Space Mono";
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 140%;
+  text-transform: capitalize;
+}
+
+.rightImages {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  background-color: var(--BackgroundSecondary);
+  border-radius: 20px;
+}
+.rightImages .heroImg {
+  overflow: hidden;
+}
+.rightImages img {
+  transition: 0.3s ease-in-out;
+}
+.rightImages:hover img {
+  transform: scale(1.1);
+}
+.rightImages .rightTexts {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.rightTexts h4 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 140%;
+  text-transform: capitalize;
+}
+.rightTexts .heroAnimakid {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.heroAnimakid p {
+  font-size: 16px;
+}

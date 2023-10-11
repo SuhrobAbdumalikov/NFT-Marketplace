@@ -1,4 +1,11 @@
 //==========>> files
+import HeroSection from "./sections/HeroSection";
+import HowItWorks from "./sections/HowItWorks";
+import BrowseCatigories from "./sections/BrowseCatigories";
+import SubscribeWidgets from "./sections/SubscribeWidgets";
+import TopArtists from "./sections/TopArtists";
+import TrendingCollection from "./sections/TrendingCollection";
+import DiscoverNFT from "./sections/DiscoverNFT";
 
 //========>> ui components
 // import PrimaryBtn from "../../components/ui/Buttons/PrimaryBtn";
@@ -17,9 +24,13 @@ const Home = () => {
   return (
     <>
       <main>
-        <div className="container">
-          <h1 style={{ height: "240px" }}>Home Page</h1>
-        </div>
+        <HeroSection />
+        <TrendingCollection />
+        <TopArtists />
+        <BrowseCatigories />
+        <DiscoverNFT />
+        <HowItWorks />
+        <SubscribeWidgets />
       </main>
     </>
   );
