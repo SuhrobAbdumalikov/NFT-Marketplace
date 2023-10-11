@@ -43,11 +43,12 @@
 }
 .rightImages .heroImg {
   overflow: hidden;
+  border-radius:20px 20px 0 0;
 }
 .rightImages img {
   transition: 0.3s ease-in-out;
 }
-.rightImages:hover img {
+.rightImages:hover .heroImg img {
   transform: scale(1.1);
 }
 .rightImages .rightTexts {

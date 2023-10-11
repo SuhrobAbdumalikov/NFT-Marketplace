@@ -1,0 +1,86 @@
+.trendingCollectionSection {
+  padding: 80px 0;
+}
+.trendingCollectionSection .container {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+.trendingCollectionSection .trendingTopTexts {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.trendingCollectionSection .trendingBottomItems {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.trendingBottomItem {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 15px;
+  width: 330px;
+}
+.trendingBottomItem .topImg {
+  width: 330px;
+  height: 330px;
+}
+.topImg img {
+  width: 100%;
+  height: 100%;
+}
+.middleImages {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.middleImages .middleImg {
+  width: 100px;
+  height: 100px;
+  position: relative;
+}
+.middleImg img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+}
+.middleImg p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--Call-to-action);
+  color: var(--Text);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  opacity: 0;
+  transition: 0.3s ease-in-out;
+  font-weight: 700;
+  font-family: "Space Mono";
+}
+.middleImg:hover p {
+  opacity: 1;
+}
+
+.bottomTexts {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.bottomTexts .trendingAvatar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.trendingAvatar span {
+  color: var(--Text);
+}
