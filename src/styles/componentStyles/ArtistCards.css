@@ -1,0 +1,57 @@
+.ArtistCard {
+  background-color: var(--BackgroundSecondary);
+  width: 270px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  gap: 20px;
+  position: relative;
+}
+.ArtistCard .avatarView {
+  display: flex;
+  align-items: start;
+}
+.ArtistCard .avatarView span {
+  font-family: "Space Mono";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+  color: var(--Caption-label-text);
+  background-color: var(--Background);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  position: absolute;
+  left: 20px;
+  top: 18px;
+}
+.ArtistCard .cardTexts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cardTexts h4 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 140%;
+  text-transform: capitalize;
+}
+.cardTexts .totalSales{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.totalSales span{
+    color:var(--Caption-label-text);
+}
+.totalSales span:last-child{
+    color:var(--Text);
+    font-family: 'space Mono';
+}
