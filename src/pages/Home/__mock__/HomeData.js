@@ -9,6 +9,9 @@ import VirtualBc from "../../../images/PNG/virtualWorldBc.png";
 import discoverCardImg from "../../../images/PNG/discoverCardImg.png";
 import discoverCardImg2 from "../../../images/PNG/discoverCardImg2.png";
 import discoverCardImg3 from "../../../images/PNG/discoverCardImg3.png";
+import inforCardIm1 from "../../../images/PNG/infoIcon1.png";
+import inforCardIm2 from "../../../images/PNG/infoIcon2.png";
+import inforCardIm3 from "../../../images/PNG/infoIcon3.png";
 
 import paintPrush from "../../../images/SVG/PaintBrush.svg";
 import swatches from "../../../images/SVG/Swatches.svg";
@@ -94,5 +97,29 @@ export const discoverNFTSCardData = [
     mainImage: discoverCardImg3,
     avatarImg: spaceOne,
     avatarTitle: "MoonDancer",
+  },
+];
+
+export const InfoCardData = [
+  {
+    id: 1,
+    cardImg: inforCardIm1,
+    cardTitle: "Setup Your wallet",
+    cardDescription:
+      "Set up your wallet of choice. Connect it to the Animarket by clicking the wallet icon in the top right corner.",
+  },
+  {
+    id: 2,
+    cardImg: inforCardIm2,
+    cardTitle: "Create Collection",
+    cardDescription:
+      "Upload your work and setup your collection. Add a description, social links and floor price.",
+  },
+  {
+    id: 3,
+    cardImg: inforCardIm3,
+    cardTitle: "Start Earning",
+    cardDescription:
+      "Choose between auctions and fixed-price listings. Start earning by selling your NFTs or trading others.",
   },
 ];

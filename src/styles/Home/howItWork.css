@@ -1,0 +1,37 @@
+.howItWorksSection {
+  padding: 80px 0;
+}
+.howItWorksSection .container {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 48px;
+}
+.howItWorksSection .topTexts {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.howItWorksSection .bottomCards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+/* Info car */
+.InfoCard {
+  background-color: var(--BackgroundSecondary);
+  padding: 10px 30px 30px 30px;
+  border-radius: 20px;
+  width: 370px;
+  height: 440px;
+  text-align:center;
+}
+.InfoCard p {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+  color:var(--Text);
+}

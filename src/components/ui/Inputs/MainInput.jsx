@@ -8,7 +8,9 @@ const MainInput = ({ placeholder, type, image, padding, width }) => {
       <input
         type={type}
         placeholder={placeholder}
-        style={padding && width ? { padding: padding, width: width } : null}
+        style={
+          padding && width ? { padding: padding, width: width } : undefined
+        }
       />
     </div>
   );

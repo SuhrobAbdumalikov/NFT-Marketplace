@@ -1,11 +1,11 @@
-h3 {
+.sectionTitle {
   font-size: 38px;
   font-weight: 600;
   line-height: 120%;
   text-transform: capitalize;
 }
 
-p {
+.descriptionTitles {
   font-size: 22px;
   font-weight: 400;
   line-height: 160%;
