@@ -1,0 +1,31 @@
+.magicMashroomSection{
+    display: flex;
+    align-items: end;
+}
+.magicMashroomSection .container {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom:60px;
+}
+.magicMashroomSection .leftSide {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 30px;
+}
+.leftSide .avatarItem {
+  background-color: var(--BackgroundSecondary);
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.avatarItem img {
+  width: 24px;
+  height: 24px;
+}
+.avatarItem span {
+  color: var(--Text);
+}
