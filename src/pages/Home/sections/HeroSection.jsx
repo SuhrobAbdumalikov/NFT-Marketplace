@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import NumberCounter from "number-counter";
+import DescriptionTitle from "../../../components/ui/Titles/DescriptionTitle";
 
 import SecondaryBtn from "../../../components/ui/Buttons/SecondaryBtn";
 import rockedIcon from "../../../images/SVG/RocketLaunch.svg";
@@ -7,7 +8,6 @@ import heroImg from "../../../images/PNG/heroImg.png";
 import avatarImg from "../../../images/SVG/AvatarheroRight.svg";
 
 import "../../../styles/Home/hero.css";
-import DescriptionTitle from "../../../components/ui/Titles/DescriptionTitle";
 
 const HeroSection = () => {
   return (

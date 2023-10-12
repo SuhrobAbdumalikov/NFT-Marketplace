@@ -5,6 +5,7 @@ import SubscribeWidgets from "./sections/SubscribeWidgets";
 import TopArtists from "./sections/TopArtists";
 import TrendingCollection from "./sections/TrendingCollection";
 import DiscoverNFT from "./sections/DiscoverNFT";
+import MagicMashroom from "./sections/MagicMashroom";
 
 const Home = () => {
   return (
@@ -15,6 +16,7 @@ const Home = () => {
         <TopArtists />
         <BrowseCatigories />
         <DiscoverNFT />
+        <MagicMashroom />
         <HowItWorks />
         <SubscribeWidgets />
       </main>

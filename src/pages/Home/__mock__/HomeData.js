@@ -6,6 +6,10 @@ import videoBC from "../../../images/PNG/videoBc.png";
 import UtilityBc from "../../../images/PNG/utilitBc.png";
 import SportBc from "../../../images/PNG/sportBc.png";
 import VirtualBc from "../../../images/PNG/virtualWorldBc.png";
+import discoverCardImg from "../../../images/PNG/discoverCardImg.png";
+import discoverCardImg2 from "../../../images/PNG/discoverCardImg2.png";
+import discoverCardImg3 from "../../../images/PNG/discoverCardImg3.png";
+
 import paintPrush from "../../../images/SVG/PaintBrush.svg";
 import swatches from "../../../images/SVG/Swatches.svg";
 import Music from "../../../images/SVG/MusicNotes.svg";
@@ -14,6 +18,9 @@ import VideoCamera from "../../../images/SVG/VideoCamera.svg";
 import magicWand from "../../../images/SVG/MagicWand.svg";
 import basketboll from "../../../images/SVG/Basketball.svg";
 import planetIcon from "../../../images/SVG/Planet.svg";
+import moondancer from "../../../images/SVG/moondancerAvatar.svg";
+import nebulaKid from "../../../images/SVG/nebulaKidAvatar.svg";
+import spaceOne from "../../../images/SVG/spaceOneAvatar.svg";
 
 export const categoriesCardData = [
   {
@@ -63,5 +70,29 @@ export const categoriesCardData = [
     cardBackImage: VirtualBc,
     cardHoverIcon: planetIcon,
     cardTitle: "Virtual Worlds",
+  },
+];
+
+export const discoverNFTSCardData = [
+  {
+    id: 1,
+    cardTitle: "Distant Galaxy",
+    mainImage: discoverCardImg,
+    avatarImg: moondancer,
+    avatarTitle: "MoonDancer",
+  },
+  {
+    id: 1,
+    cardTitle: "Life On Edena",
+    mainImage: discoverCardImg2,
+    avatarImg: nebulaKid,
+    avatarTitle: "NebulaKid",
+  },
+  {
+    id: 1,
+    cardTitle: "AstroFiction",
+    mainImage: discoverCardImg3,
+    avatarImg: spaceOne,
+    avatarTitle: "MoonDancer",
   },
 ];
