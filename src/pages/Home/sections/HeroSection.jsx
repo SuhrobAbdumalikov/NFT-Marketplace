@@ -19,8 +19,21 @@ const HeroSection = () => {
             description="NFT marketplace UI created
             with Anima for Figma. Collect, buy and
             sell art from more than 20k NFT artists."
-            width={640}
           />
+          <div className="rightImagesTablet">
+            <div className="rightImages">
+              <div className="heroImg">
+                <img src={heroImg} alt="hero-img" loading="lazy" />
+              </div>
+              <div className="rightTexts">
+                <h4>Space Walking</h4>
+                <div className="heroAnimakid">
+                  <img src={avatarImg} alt="" />
+                  <p>Animakid</p>
+                </div>
+              </div>
+            </div>
+          </div>
           <Link to="CreateAccount">
             <SecondaryBtn title="Get Started" image={rockedIcon} />
           </Link>

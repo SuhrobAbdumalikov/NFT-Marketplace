@@ -22,6 +22,10 @@
 }
 .subscribeSection .rightSide {
   width: 425px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 25px;
 }
 .rightSide .emailAndBtn {
   display: flex;
@@ -30,4 +34,72 @@
 .emailAndBtn a {
   margin-left: -30px;
   z-index: 10;
+}
+
+/* media  */
+
+@media (max-width: 1100px) {
+  .subscribeSection .leftImg {
+    width: 400px;
+  }
+  .subscribeSection .rightSide {
+    width: 400px;
+  }
+}
+
+@media (max-width: 980px) {
+  .leftImg {
+    width: 420px;
+  }
+  .rightSide .emailAndBtn {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+  }
+  .subscribeSection .container {
+    gap: 30px;
+  }
+  .emailAndBtn a {
+    margin-left: 0px;
+  }
+}
+
+@media (max-width: 834px) {
+  .subscribeSection .container {
+    padding: 40px;
+  }
+  .subscribeSection .leftImg {
+    width: 330px;
+  }
+}
+
+@media (max-width: 550px) {
+  .subscribeSection .container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .subscribeSection .rightSide {
+    align-items: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 450px) {
+  .subscribeSection .container {
+    padding: 0px;
+  }
+}
+
+@media (max-width: 377px) {
+  .subscribeSection .container {
+    text-align: start;
+  }
+  .subscribeSection .rightSide {
+    align-items: start;
+  }
+  .subscribeSection .leftImg {
+    width: 100%;
+  }
 }

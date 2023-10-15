@@ -43,15 +43,76 @@
   line-height: 140%;
   text-transform: capitalize;
 }
-.cardTexts .totalSales{
-    display: flex;
-    align-items: center;
-    gap:10px;
+.cardTexts .totalSales {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
-.totalSales span{
-    color:var(--Caption-label-text);
+.totalSales span {
+  color: var(--Caption-label-text);
 }
-.totalSales span:last-child{
-    color:var(--Text);
-    font-family: 'space Mono';
+.totalSales span:last-child {
+  color: var(--Text);
+  font-family: "space Mono";
+}
+
+/* media */
+@media (max-width: 1400px) {
+  .ArtistCard {
+    width: 250px;
+  }
+}
+
+@media (max-width: 1250px) {
+  .ArtistCard {
+    width: 230px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .ArtistCard {
+    width: 290px;
+  }
+}
+
+@media (max-width: 834px) {
+  .ArtistCard {
+    width: 313px;
+    flex-direction: row;
+  }
+  .ArtistCard .avatarView img {
+    width: 60px;
+  }
+  .ArtistCard .cardTexts {
+    align-items: start;
+  }
+  .ArtistCard .avatarView span {
+    left: 15px;
+    top: 11px;
+  }
+}
+
+@media (max-width: 450px) {
+  .ArtistCard{
+    width: 347px;
+    justify-content: space-evenly;
+  }
+  .ArtistCard .avatarView span{
+    left:25px;
+  }
+}
+
+@media (max-width: 377px) {
+  .ArtistCard{
+    width: 307px;
+  }
+  .ArtistCard .avatarView span{
+    left: 18px;
+  }
+  .cardTexts h4{
+    font-size: 20px;
+  }
+  .totalSales span{
+    font-size: 15px;
+  }
 }

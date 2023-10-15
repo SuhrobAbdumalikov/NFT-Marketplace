@@ -24,7 +24,7 @@ const TrendingCollection = () => {
           <SectionTitle sectionTitle="Trending Collection" />
           <DescriptionTitle description="Checkout our weekly updated trending collection." />
         </div>
-        <div className="trendingBottomItems">
+        <div className="trendingBottomItemsAll">
           <Collectioncards
             mainBigImg={dogImg}
             fMiddleImg={foxImg}

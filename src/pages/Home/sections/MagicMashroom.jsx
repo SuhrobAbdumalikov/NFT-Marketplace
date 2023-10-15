@@ -30,7 +30,14 @@ const MagicMashroom = () => {
               <span>Shroomie</span>
             </div>
           </Link>
-          <SectionTitle sectionTitle={"Magic Mashrooms"} fontSize={51} />
+          <div className="mashroomBtTitle">
+            <SectionTitle sectionTitle={"Magic Mashrooms"} />
+          </div>
+          <div className="rightTimerTablet">
+            <div className="rightTimer">
+              <Timer hour={59} />
+            </div>
+          </div>
           <Link to={"NFTPages"}>
             <WhiteBtn title={"See NFT"} image={eyeIcon} />
           </Link>

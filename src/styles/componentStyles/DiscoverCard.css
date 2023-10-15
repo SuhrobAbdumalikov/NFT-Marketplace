@@ -65,3 +65,50 @@
   font-family: "Space Mono";
   font-size: 16px;
 }
+
+/* media */
+
+@media (max-width: 1400px) {
+  .discoverCards {
+    width: 350px;
+  }
+}
+
+@media (max-width: 1250px) {
+  .discoverCards {
+    width: 320px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .discoverCards {
+    width: 300px;
+  }
+  .discoverCards .topImage {
+    height: 270px;
+  }
+}
+
+@media (max-width: 980px) {
+  .discoverCards {
+    width: 355px;
+  }
+}
+
+@media (max-width: 834px) {
+  .discoverCards{
+    width: 306px;
+  }
+}
+
+@media (max-width: 450px) {
+  .discoverCards{
+    width: 347px;
+  }
+}
+
+@media (max-width: 377px) {
+  .discoverCards{
+    width: 307px;
+  }
+}

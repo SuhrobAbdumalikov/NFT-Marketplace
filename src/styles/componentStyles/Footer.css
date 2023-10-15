@@ -88,3 +88,32 @@ footer .bottomFooter {
   border-top: 1px solid var(--Caption-label-text);
   padding-top: 20px;
 }
+
+/* media */
+
+@media (max-width: 980px) {
+  .topFooter {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 450px) {
+  .getEmailContent .getEmail {
+    flex-direction: column;
+    align-items: start;
+  }
+  .getEmailContent .getEmail .btnEmail {
+    margin-top: 16px;
+    margin-left: 0px;
+  }
+}
+
+@media (max-width: 377px) {
+  .getEmailContent h3+p{
+    width: 100%;
+  }
+  .bottomFooter a{
+    font-size: 12px;
+  }
+}

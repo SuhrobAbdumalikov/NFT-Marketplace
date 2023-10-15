@@ -29,3 +29,76 @@
 .navMenu li a:hover {
   color: var(--Call-to-action);
 }
+.menu {
+  display: none;
+}
+
+@media (max-width: 1100px) {
+  .navMenu {
+    gap: 0px;
+  }
+}
+
+@media (max-width: 980px) {
+  .navMenu li {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 835px) {
+  .navBar {
+    padding: 15px 0;
+  }
+  .navBar .logo {
+    width: 220px;
+  }
+  .logo a img {
+    width: 100%;
+  }
+
+  .menu {
+    display: flex;
+  }
+  .navMenu {
+    display: none;
+  }
+  .navMenu.openBar {
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    position: fixed;
+    z-index: 100;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+  }
+  .menuBar {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .xMark {
+    position: fixed;
+    z-index: 200;
+    margin-left: -20px;
+  }
+  .navMenu li a {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 377px) {
+  .navBar .logo {
+    width: 180px;
+  }
+}
