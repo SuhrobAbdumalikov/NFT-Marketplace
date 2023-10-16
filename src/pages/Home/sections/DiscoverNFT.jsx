@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { discoverNFTSCardData } from "../__mock__/homeData";
+import { discoverNFTSCardData } from "../__mock__/HomeData";
 import SecondaryBtn from "../../../components/ui/Buttons/SecondaryBtn";
 import DescriptionTitle from "../../../components/ui/Titles/DescriptionTitle";
 import SectionTitle from "../../../components/ui/Titles/SectionTitle";
