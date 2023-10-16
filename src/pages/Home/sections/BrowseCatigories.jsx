@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { categoriesCardData } from "../__mock__/homeData";
+import { categoriesCardData } from "../__mock__/HomeData";
 
 import CatigoriesCard from "../components/CatigoriesCard";
 import SectionTitle from "../../../components/ui/Titles/SectionTitle";
