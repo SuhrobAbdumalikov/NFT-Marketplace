@@ -7,7 +7,7 @@ import {
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
 
-import MainInput from "../ui/Inputs/mainInput";
+import MainInput from "../ui/Inputs/MainInput";
 import SecondaryBtn from "../ui/Buttons/SecondaryBtn";
 
 import logo from "../../images/SVG/Logo.svg";
