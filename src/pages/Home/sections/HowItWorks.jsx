@@ -1,4 +1,4 @@
-import { InfoCardData } from "../__mock__/homeData";
+import { InfoCardData } from "../__mock__/HomeData";
 import DescriptionTitle from "../../../components/ui/Titles/DescriptionTitle";
 import SectionTitle from "../../../components/ui/Titles/SectionTitle";
 import InforCard from "../components/InforCard";
