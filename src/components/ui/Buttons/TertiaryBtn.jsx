@@ -13,7 +13,7 @@ const TertiaryBtn = ({ type, title, image, height, padding }) => {
           : { height: 46, padding: "0 50px" }
       }
     >
-      <img src={image} alt="btnImg" />
+      {image ? <img src={image} alt="btnImg" /> : null}
       <p>{title}</p>
     </div>
   );

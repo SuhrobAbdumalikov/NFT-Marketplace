@@ -41,11 +41,16 @@
 
 .rightImages {
   width: 510px;
+  height: 510px;
   display: flex;
   flex-direction: column;
   align-items: start;
   background-color: var(--BackgroundSecondary);
   border-radius: 20px;
+}
+.rightImages .heroImg > img {
+  height: 400px;
+  width: 100%;
 }
 .rightImages .heroImg {
   width: 510px;
@@ -113,9 +118,14 @@
   }
   .rightImages {
     width: 360px;
+    height: 400px;
   }
   .rightImages .heroImg {
     width: 360px;
+  }
+  .rightImages .heroImg img {
+    width: 100%;
+    height: 300px;
   }
 }
 
@@ -131,42 +141,47 @@
   }
   .rightImages {
     width: 300px;
+    height: 360px;
   }
   .rightImages .heroImg {
     width: 300px;
   }
+  .rightImages .heroImg img{
+    width: 100%;
+    height: 250px;
+  }
 }
 
 @media (max-width: 700px) {
-  .heroSection .container{
-    text-align:center;
+  .heroSection .container {
+    text-align: center;
   }
-  .heroSection .leftTexts{
+  .heroSection .leftTexts {
     align-items: center;
   }
-  .rightImages{
+  .rightImages {
     display: none;
   }
-  .rightImagesTablet{
+  .rightImagesTablet {
     display: flex;
   }
-  .rightImagesTablet .rightImages{
+  .rightImagesTablet .rightImages {
     display: flex;
   }
 }
 
 @media (max-width: 377px) {
-  .heroSection .container{
-    text-align:start;
+  .heroSection .container {
+    text-align: start;
   }
-  .heroSection .leftTexts{
+  .heroSection .leftTexts {
     align-items: start;
     width: 100%;
   }
-  .leftTexts h1{
+  .leftTexts h1 {
     width: 100%;
   }
-  .heroSection .rightImages .heroImg{
+  .heroSection .rightImages .heroImg {
     width: 100%;
   }
 }

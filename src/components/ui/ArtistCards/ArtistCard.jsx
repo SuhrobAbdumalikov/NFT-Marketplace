@@ -1,6 +1,5 @@
 import PropTypes from "prop-types";
 
-// import keepitrealAvatar from "../../../images/SVG/keepitrealAvatar.svg";
 import "../../../styles/componentStyles/ArtistCards.css";
 
 const ArtistCard = ({ cardNum, avatarImg, cardName, width }) => {

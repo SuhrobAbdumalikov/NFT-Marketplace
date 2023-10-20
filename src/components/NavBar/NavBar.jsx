@@ -57,7 +57,7 @@ const NavBar = () => {
               <li>
                 <NavLink to="CreateWallet">Connect a wallet</NavLink>
               </li>
-              <NavLink to="CreateAccount" className='btnTablet'>
+              <NavLink to="CreateAccount" className="btnTablet">
                 <SecondaryBtn
                   title="Sign Up"
                   image={userIcon}
